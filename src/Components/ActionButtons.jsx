@@ -2,14 +2,13 @@ import style from "../styles/Home.module.css";
 import { Button } from "./Button";
 
 export const ActionButtons = ({ setSelectedTab, selectedTab }) => {
-  const buttons = ["All", "Active", "Complete"];
+  const buttonsText = ["All", "Active", "Complete"];
   return (
     <div className={style.tab}>
-      {buttons.map((text, index) => {
+      {buttonsText.map((text, index) => {
         const changeBtnColor = () => {
           setSelectedTab(text);
         };
-
         return (
           <Button
             key={index}
